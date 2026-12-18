@@ -9,6 +9,16 @@
 // Everyone right, everyone tired: nobody loses face, argument ends.
 // The voice note is the true enemy of every group chat alive.
 // Making it a losing move turns silence into the winning play.
+// Every long group chat reaches the hour where nobody is persuading
+// anybody and everybody is simply too tired to surrender.
+// A formal motion lets the whole room step back with dignity intact,
+// because procedure can end what pride refuses to finish.
+// Declaring everyone right removes the last prize worth fighting for,
+// and declaring everyone tired names the truth under the argument.
+// Then the voice note becomes the one unforgivable escalation:
+// four minutes of audio nobody asked for and nobody can skim.
+// Peace, in a group chat, is mostly a ban on new formats.
+// The reply works because it is a treaty disguised as a joke.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
