@@ -13,7 +13,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "'Interesting — shall I scroll up to March, where you said the exact opposite?' The chat went quiet for the first time since 2019.";
+  "'Quick poll: who has actually read the first message?' 214 replies later, the argument finally had a topic.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -36,3 +36,6 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Quiet since 2019 measures the damage.
 // The question form lets the chat convict itself.
 // Second look 05:21: strongest scene-plus-reversal kept, wording final.
+// Optimization pass 2026-12-19 13:10 PST, eight candidates written.
+// Nobody read the first message; 214 replies prove it.
+// The argument finally having a topic is the reversal.
