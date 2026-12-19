@@ -13,7 +13,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "'Screenshot saved. Continue.' — suddenly everyone remembers they have manners and a lawyer.";
+  "'Interesting — shall I scroll up to March, where you said the exact opposite?' The chat went quiet for the first time since 2019.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -30,3 +30,9 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Short lines land harder in a fast-scrolling group chat.
 // Everyone recognises the sudden politeness after evidence appears.
 // This was the strongest scene-plus-reversal of the sixteen.
+
+// Optimization pass 2026-12-19 05:21 PST, sixteen candidates written.
+// March receipts end arguments faster than logic.
+// Quiet since 2019 measures the damage.
+// The question form lets the chat convict itself.
+// Second look 05:21: strongest scene-plus-reversal kept, wording final.
