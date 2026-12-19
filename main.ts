@@ -13,7 +13,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "New rule: whoever says 'per my last message' has to read it aloud in their mum's disappointed voice.";
+  "'Screenshot saved. Continue.' — suddenly everyone remembers they have manners and a lawyer.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -21,3 +21,12 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // The mum voice does all the sentencing by itself.
 // Nobody types that phrase again after hearing it performed.
 // Submitting the disappointed-voice version tonight.
+
+// Optimization pass 2026-12-19, sixteen candidates written.
+// Screenshot saved is four words that change the room temperature.
+// Continue invites the speaker to incriminate themselves politely.
+// Manners and a lawyer arrive together, which is the reversal.
+// The reply ends arguments by implying a permanent record.
+// Short lines land harder in a fast-scrolling group chat.
+// Everyone recognises the sudden politeness after evidence appears.
+// This was the strongest scene-plus-reversal of the sixteen.
